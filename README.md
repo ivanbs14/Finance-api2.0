@@ -33,6 +33,8 @@ $ npm install
 
 ## Compile and run the project
 
+Set `MONGODB_URI` in your environment or in an untracked `.env` file before starting the API.
+
 ```bash
 # development
 $ npm run start
